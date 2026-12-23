@@ -2,7 +2,7 @@
 
 ![A spiral galaxy made of glowing strands, with one small orange star in its arm](stills/12-galaxy.jpg)
 
-**We are just a dot in the galaxy.**
+**We are just a dot in the galaxy. A 30-second psytrance horror film made entirely in code.**
 
 It's late in HSR Layout, Bengaluru. A woman is walking home alone, and something is behind her.
 
@@ -16,7 +16,7 @@ All that fear, all that running. From here, it's one dot.
 
 ## The film
 
-A 30-second psytrance horror film with sound, made entirely in code: 1920 × 1080, 24 fps, 720 frames.
+1920 × 1080, 24 fps, 720 frames, with sound.
 
 - **No** AI video or image generators, stock footage, photos, downloaded 3D models or audio samples.
 - **No Blender or game engine.** The renderer is written for this film in C++, on top of one open-source ray-tracing library, [Embree](https://github.com/RenderKit/embree).
