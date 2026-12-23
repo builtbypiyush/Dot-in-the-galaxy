@@ -1,8 +1,20 @@
 # Dot in the galaxy
 
-![A giant glowing mushroom standing on a skirt of roots, with more mushrooms behind it](stills/08-mushroom.jpg)
+![A spiral galaxy made of glowing strands, with one small orange star in its arm](stills/12-galaxy.jpg)
 
-A woman walks home through the bylanes of HSR Layout, Bengaluru. Something follows her, and we are its eyes. She runs. The camera goes into her hair and comes out in another galaxy.
+**We are just a dot in the galaxy.**
+
+It's late in HSR Layout, Bengaluru. A woman is walking home alone, and something is behind her.
+
+The street lamps die one by one. She walks faster. Then she runs. Tonight, this street is her whole universe.
+
+Then we get too close. We fall into her hair, and the strands become the roots of a giant mushroom. One mushroom becomes an endless farm. The farm freezes over. The ice curves into a planet, and the planet shrinks to a point of light in a galaxy, its arms made of strands, like hair.
+
+That point of light turns orange. It flickers, just like the lamp on her street.
+
+All that fear, all that running. From here, it's one dot.
+
+## The film
 
 A 30-second psytrance horror film with sound, made entirely in code: 1920 × 1080, 24 fps, 720 frames.
 
@@ -18,12 +30,10 @@ This repo holds the code, the finished soundtrack ([`score.wav`](score.wav)) and
 
 | | | |
 |---|---|---|
-| ![The lane](stills/01-lane.jpg) 0:00 The lane | ![She stops](stills/02-stop.jpg) 0:05 She stops | ![The dark chases her](stills/03-lamps-die.jpg) 0:08 The dark chases her |
-| ![She runs](stills/04-run.jpg) 0:12 She runs | ![Into the hair](stills/05-hair.jpg) 0:13 Into the hair | ![Strands become cables](stills/06-cables.jpg) 0:15 Strands become cables |
-| ![The drop](stills/07-gills.jpg) 0:17 The drop | ![One mushroom](stills/08-mushroom.jpg) 0:17 One mushroom | ![An endless farm](stills/09-farm.jpg) 0:21 An endless farm |
-| ![Frost takes it](stills/10-ice.jpg) 0:23 Frost takes it | ![A frozen planet](stills/11-planet.jpg) 0:26 A frozen planet | ![A galaxy of strands](stills/12-galaxy.jpg) 0:29 A galaxy of strands |
-
-The last star turns the same orange as the street lamps and flickers like the one in the first shot.
+| ![The lane](stills/01-lane.jpg) | ![She stops](stills/02-stop.jpg) | ![The dark chases her](stills/03-lamps-die.jpg) |
+| ![She runs](stills/04-run.jpg) | ![Into the hair](stills/05-hair.jpg) | ![Strands become cables](stills/06-cables.jpg) |
+| ![The drop](stills/07-gills.jpg) | ![One mushroom](stills/08-mushroom.jpg) | ![An endless farm](stills/09-farm.jpg) |
+| ![Frost takes it](stills/10-ice.jpg) | ![A frozen planet](stills/11-planet.jpg) | ![A galaxy of strands](stills/12-galaxy.jpg) |
 
 ## How it is made
 
@@ -63,7 +73,7 @@ PASS2=pass2 ../src/post 1920 1080 final 0 720 | ffmpeg -f rawvideo -pix_fmt bgr2
 
 - A full render takes roughly 5 hours on 2 CPU cores and does not use a graphics card.
 - You can stop and restart it. Finished frames are skipped; delete a frame file to redo it.
-- Frames 390–399 and 716–719 are missing on purpose. They are black in the film.
+- Frames 390 to 399 and 716 to 719 are missing on purpose. They are black in the film.
 - After changing `human.h`, delete `out/sim.bin` so the walk, cloth and hair are solved again.
 - `python3 ../src/check.py film.mp4` measures flashes, the black gap and sudden jumps. It also needs OpenCV.
 
@@ -80,13 +90,6 @@ PASS2=pass2 ../src/post 1920 1080 final 0 720 | ffmpeg -f rawvideo -pix_fmt bgr2
 | Strands shared by hair and roots | `micro.h` |
 | Colour, glow and grain | `post.cpp` |
 | Music and sound effects | `music.py` |
-
-## What is still weak
-
-- Her half turn at 0:05 reads more as a pause than a scare.
-- Her left sleeve tapers to a point in a few frames, with no clear hand.
-- Her hair bunches up for about three frames mid-run, at 0:11.8.
-- At 0:14.8 you can see one set of strands fade as another comes in.
 
 ## Licence
 
