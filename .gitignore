@@ -1,0 +1,7 @@
+ext/
+out/
+src/render
+src/post
+*.half
+*.mp4
+__pycache__/

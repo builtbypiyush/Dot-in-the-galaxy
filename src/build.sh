@@ -1,0 +1,1 @@
+E=../ext/embree/lib; g++ -O3 -march=native -ffast-math -fopenmp -std=c++17 $1 main.cpp -o render -L$E -lembree4 -Wl,-rpath,$PWD/$E 2>&1 | grep -E "error|undefined" ; g++ -O3 -march=native -ffast-math -fopenmp -std=c++17 post.cpp -o post 2>&1 | grep error
